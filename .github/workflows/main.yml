@@ -1,3 +1,4 @@
+
 name: Compilar Gancho Pro
 
 on:
@@ -16,6 +17,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.5
+      - name: Crear textura
+        run: |
+          mkdir -p src/main/resources/assets/ganchopro/textures/item
+          echo "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAgUlEQVR42mNgoCeQk1P5D8Nkad535ML/dx9/gGmSDAEpbmqbBNcIM4xoQ7AZAOLTxwBcmr39IggbgK4ZJka0ZpBCbE4lSvOyIrv/VQEa/68dmfR/xZQk0gIMphnmZ6INASk462bzf5qGMopiolIfLs1kOZt+mkEgwEjiPwiTpRkIAANaoXlFQZK+AAAAAElFTkSuQmCC" | base64 -d > src/main/resources/assets/ganchopro/textures/item/gancho_pro.png
       - name: Compilar
         run: gradle build
       - uses: actions/upload-artifact@v4
