@@ -1,0 +1,10 @@
+{
+  "item.ganchopro.gancho_pro": "Gancho Pro",
+  "key.ganchopro.menu": "Open Gancho Pro menu",
+  "key.categories.ganchopro": "Gancho Pro",
+  "gui.ganchopro.title": "Gancho Pro - Settings",
+  "gui.ganchopro.range": "Range: %s blocks",
+  "gui.ganchopro.speed": "Speed: %sx",
+  "gui.ganchopro.reset": "Reset",
+  "message.ganchopro.out_of_range": "No block within range (%s blocks)"
+}
