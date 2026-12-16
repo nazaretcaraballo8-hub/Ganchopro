@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ganchopro",
+  "version": "${version}",
+  "name": "Gancho Pro",
+  "description": "Un gancho de agarre con menu para ajustar el alcance y la velocidad.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.ganchopro.GanchoPro"],
+    "client": ["com.ganchopro.client.GanchoProClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
